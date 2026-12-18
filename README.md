@@ -24,6 +24,7 @@ $ gh skill install toshimaru/skills --scope user --agent universal
 ## Available skills
 
 - [gh-cli](skills/gh-cli/SKILL.md)
+- [safe-to-merge](skills/safe-to-merge/SKILL.md)
 
 ## Favorite skills
 
